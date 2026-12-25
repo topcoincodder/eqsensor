@@ -1,0 +1,150 @@
+{
+  "source": "SYNTHETIC seeded perturbation; not actual seismic data",
+  "units": "arbitrary synthetic units",
+  "station_ids": [
+    "CHD",
+    "JTG",
+    "LAY",
+    "LUX",
+    "QIX"
+  ],
+  "sample_rate_hz": 2.0,
+  "signal_config": {
+    "fs": 2.0,
+    "window_seconds": 3600,
+    "levels": 8,
+    "filter_low": 0.01,
+    "filter_high": 0.15,
+    "feature_low": 0.01,
+    "feature_high": 0.1
+  },
+  "model_config": {
+    "baseline_hours": 72,
+    "train_fraction": 0.6666666666666666,
+    "calibration_quantile": 0.95,
+    "minimum_robust_score": 4.0,
+    "min_stations": 3,
+    "correlation_hours": 12,
+    "seed": 42
+  },
+  "station_calibration": {
+    "CHD": {
+      "train_windows": 48,
+      "calibration_windows": 24,
+      "feature_names": [
+        "dominant_frequency_hz",
+        "log_band_power",
+        "log_peak_amplitude"
+      ],
+      "median": [
+        0.055,
+        -0.2796922489658518,
+        -0.007299526427278444
+      ],
+      "scale": [
+        0.0008,
+        0.08647095705771178,
+        0.04661947284828606
+      ],
+      "robust_threshold": 4.0,
+      "iforest_threshold": 0.5701029869123213
+    },
+    "JTG": {
+      "train_windows": 48,
+      "calibration_windows": 24,
+      "feature_names": [
+        "dominant_frequency_hz",
+        "log_band_power",
+        "log_peak_amplitude"
+      ],
+      "median": [
+        0.058888888888888886,
+        -0.26600735558306654,
+        -0.046156170772907706
+      ],
+      "scale": [
+        0.0008,
+        0.0789360187817837,
+        0.04423226644625213
+      ],
+      "robust_threshold": 4.0,
+      "iforest_threshold": 0.6728616745845744
+    },
+    "LAY": {
+      "train_windows": 48,
+      "calibration_windows": 24,
+      "feature_names": [
+        "dominant_frequency_hz",
+        "log_band_power",
+        "log_peak_amplitude"
+      ],
+      "median": [
+        0.06305555555555556,
+        -0.2684540618877298,
+        -0.012376564456025032
+      ],
+      "scale": [
+        0.0008,
+        0.09310852282463021,
+        0.05136957874235526
+      ],
+      "robust_threshold": 4.0,
+      "iforest_threshold": 0.6357461540845014
+    },
+    "LUX": {
+      "train_windows": 48,
+      "calibration_windows": 24,
+      "feature_names": [
+        "dominant_frequency_hz",
+        "log_band_power",
+        "log_peak_amplitude"
+      ],
+      "median": [
+        0.02,
+        -0.27892987748361997,
+        -0.00702228195677466
+      ],
+      "scale": [
+        0.0008,
+        0.0881474748196709,
+        0.049268231068427086
+      ],
+      "robust_threshold": 4.0,
+      "iforest_threshold": 0.6300269397163079
+    },
+    "QIX": {
+      "train_windows": 48,
+      "calibration_windows": 24,
+      "feature_names": [
+        "dominant_frequency_hz",
+        "log_band_power",
+        "log_peak_amplitude"
+      ],
+      "median": [
+        0.07111111111111111,
+        -0.26256430363403227,
+        -0.04367717258149663
+      ],
+      "scale": [
+        0.0008,
+        0.07295627482852282,
+        0.04
+      ],
+      "robust_threshold": 4.0,
+      "iforest_threshold": 0.6684281949249685
+    }
+  },
+  "heldout_windows": 48,
+  "network_candidate_windows": 14,
+  "synthetic_metrics": {
+    "true_positive": 14,
+    "false_positive": 0,
+    "true_negative": 34,
+    "false_negative": 0,
+    "recall": 1.0,
+    "precision": 1.0,
+    "false_positive_rate": 0.0,
+    "evaluation_scope": "synthetic held-out windows only; NOT earthquake prediction performance"
+  },
+  "disclaimer": "Research anomaly scores only. Not a validated earthquake forecast or warning."
+}

@@ -1,0 +1,33 @@
+test_csv_gap_rejected (test_lab.DataTest.test_csv_gap_rejected) ... ok
+test_csv_uniform_loaded (test_lab.DataTest.test_csv_uniform_loaded) ... ok
+test_flatline_rejected (test_lab.DataTest.test_flatline_rejected) ... ok
+test_npz_roundtrip (test_lab.DataTest.test_npz_roundtrip) ... ok
+test_partial_window_rejected (test_lab.DataTest.test_partial_window_rejected) ... ok
+test_chronological_calibration_and_no_baseline_alerts (test_lab.ModelTest.test_chronological_calibration_and_no_baseline_alerts) ... ok
+test_future_changes_do_not_change_past_scores (test_lab.ModelTest.test_future_changes_do_not_change_past_scores) ... ok
+test_synthetic_end_to_end (test_lab.ModelTest.test_synthetic_end_to_end) ... ok
+test_constant_removed (test_lab.SignalTest.test_constant_removed) ... ok
+test_db4_perfect_reconstruction_non_dyadic (test_lab.SignalTest.test_db4_perfect_reconstruction_non_dyadic) ... ok
+test_frequency_and_high_frequency_attenuation (test_lab.SignalTest.test_frequency_and_high_frequency_attenuation) ... ok
+test_invalid_frequency_rejected (test_lab.SignalTest.test_invalid_frequency_rejected) ... ok
+test_nonfinite_rejected (test_lab.SignalTest.test_nonfinite_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 3.698s
+
+OK
+{
+  "heldout_windows": 48,
+  "network_candidate_windows": 14,
+  "synthetic_metrics": {
+    "true_positive": 14,
+    "false_positive": 0,
+    "true_negative": 34,
+    "false_negative": 0,
+    "recall": 1.0,
+    "precision": 1.0,
+    "false_positive_rate": 0.0,
+    "evaluation_scope": "synthetic held-out windows only; NOT earthquake prediction performance"
+  },
+  "disclaimer": "Research anomaly scores only. Not a validated earthquake forecast or warning."
+}
